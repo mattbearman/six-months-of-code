@@ -16,14 +16,26 @@ export function solveForInput(part: 1 | 2, inputFile: string): number
 
 This allows the root `solve.ts` file to do its thing.
 
-Each day should also have an `input.example.txt` file, a `solver.test.ts` file, and a `notes.md` file, but I can see myself getting lazy with those as this goes on...
+Each day should also have a `solver.test.ts` file, and a `notes.md` file, but I can see myself getting lazy with those as this goes on...
+
+## Testing
+
+`shared/test-helpers.ts` exports a `testTable` helper function, which takes an array of hashes, each hash has keys for `part: 1 | 2`, `input: string` and `answer: number`. Remember the trailing new lines on the input to make it like they've come from a text file.
+
+There's also a `testRealInput` helper. That requires `input.real.txt`, `answer.pt1.txt` and `answer.pt2.txt` files. These files are all git ignored, if the files are missing, that helper just skips.
+
+Tests are run with NPM
+
+```sh
+npm test
+```
 
 ## Running
 
-Call the `solve` script passing in the day, part, and optionally the input file.
+Call the `solve` script passing in the day, part, and optionally the input string.
 
  - Days don't need to be zero padding, ie: `npm solve -- 1 1` will run the files in the `day-01` directory
- - Omitting the input file argument will default to the `input.real.txt` input file
+ - Omitting the input file argument will default to the content of the `input.real.txt` input file
  - Input files are read from the same directory as the solver - `day-DD`
 
 ```sh
@@ -31,20 +43,10 @@ Call the `solve` script passing in the day, part, and optionally the input file.
 npm run solve -- 1 1
 
 # Run the specified input on day 3, part 2
-npm run solve -- 03 2 input.fake.txt
+npm run solve -- 03 2 abc123
 ```
 
 _To be honest, it's quicker and easier to use `node solve.ts`, I just like not specifying the file extension_
-
-## Testing
-
-Each day (should) have a test suite, which at the very least runs the example inputs and checks for the expected outputs, eg: day 1 part 1 expects `input.example.txt` to return `186276`
-
-Tests are run with NPM
-
-```sh
-npm test
-```
 
 ## Clauding
 

@@ -1,4 +1,7 @@
-# Day 1 - 2026-12-07
+# Day 1
+
+_Due date: 2026-12-07_
+_Completed: 2026-12-07_
 
 Just scraped this one in at the end of the first week...
 

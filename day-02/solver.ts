@@ -1,18 +1,15 @@
-import { readFileSync } from "node:fs";
 import { countOccurrences } from "../day-01/solver.ts";
 
 const pattern: string[] = "roygbv".split("");
 const patternLength = pattern.length;
 
-export function solveForInput(part: 1 | 2, inputFile: string): number {
-  const puzzleInput = readFileSync(inputFile, "utf-8");
-
+export function solveForInput(part: 1 | 2, input: string): number {
   switch (part) {
     case 1:
-      return distanceTraveled(puzzleInput);
+      return distanceTraveled(input);
 
     case 2:
-      return maxDistanceTraveled(puzzleInput);
+      return maxDistanceTraveled(input);
   }
 }
 

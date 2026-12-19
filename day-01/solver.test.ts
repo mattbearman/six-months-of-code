@@ -1,19 +1,41 @@
-import { test } from "node:test";
-import assert from "node:assert/strict";
+import { testRealInput, testTable } from "../shared/test-helpers.ts";
 import { solveForInput } from "./solver.ts";
 
-test("part 1 example", () => {
-  assert.equal(solveForInput(1, "./day-01/input.example.txt"), 186276);
-});
+const input = `57
+57
+55
+57
+76
+78
+57
+45
+43
+78
+43
+76
+43
+78
+57
+45
+57
+76
+43
+43
+76
+`;
 
-test("part 1 real", () => {
-  assert.equal(solveForInput(1, "./day-01/input.real.txt"), 65837772);
-});
+testTable(solveForInput, [
+  {
+    part: 1,
+    input: input,
+    answer: 186276
+  },
+  {
+    part: 2,
+    input: input,
+    answer: 193050
+  }
+]);
 
-test("part 2 example", () => {
-  assert.equal(solveForInput(2, "./day-01/input.example.txt"), 193050);
-});
-
-test("part 2 real", () => {
-  assert.equal(solveForInput(2, "./day-01/input.real.txt"), 49776384);
-});
+testRealInput(solveForInput, 1, 1);
+testRealInput(solveForInput, 1, 2);

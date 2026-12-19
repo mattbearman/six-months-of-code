@@ -1,4 +1,7 @@
-# Day 2 - 2026-12-08
+# Day 2
+
+_Due date: 2026-12-14_
+_Completed: 2026-12-08_
 
 ## My modulus sense is tingling
 

@@ -1,8 +1,5 @@
-import { readFileSync } from "node:fs";
-
-export function solveForInput(part: 1 | 2, inputFile: string): number {
-  const puzzleInput = readFileSync(inputFile, "utf-8");
-  const idCounts = countOccurrences(puzzleInput.split("\n"), /\d+/);
+export function solveForInput(part: 1 | 2, input: string): number {
+  const idCounts = countOccurrences(input.split("\n"), /\d+/);
 
   let idCountsArray = sortOccurrences(idCounts, part === 1 ? "desc" : "asc");
 
