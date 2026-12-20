@@ -89,7 +89,62 @@ testTable(solveForInput, [
 #####
 #####`,
     answer: 30
-  }
+  },
+  {
+    part: 2,
+    input: `.#...
+....#
+.....
+#....
+...#.
+`,
+    answer: 1
+  },
+  {
+    part: 2,
+    input: `..#..
+.....
+#...#
+.....
+..#..
+`,
+    answer: 1
+  },
+  {
+    part: 2,
+    input: `....#..
+.......
+#......
+.......
+......#
+.......
+..#....
+`,
+    answer: 1
+  },
+  {
+    part: 2,
+    input: `..#....
+....#..
+.#....#
+...#...
+#....#.
+..#....
+....#..
+`,
+    answer: 6
+  },
+  {
+    part: 2,
+    input: `#.###
+.##.#
+##.##
+.#.#.
+.##.#
+`,
+    answer: 5
+  },
 ]);
 
 testRealInput(solveForInput, 3, 1);
+testRealInput(solveForInput, 3, 2);

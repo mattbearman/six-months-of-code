@@ -54,17 +54,17 @@ function maxDistanceTraveled(puzzleInput: string): number {
     let offset = patternLength;
 
     for (offset; offset > 0; offset--) {
-      console.log("Offset: ", offset);
+      // console.log("Offset: ", offset);
 
       const movingTo = pattern[(patternPosition + offset) % patternLength];
-      console.log(`moving from ${currentWaypoint} to ${movingTo}`);
+      // console.log(`moving from ${currentWaypoint} to ${movingTo}`);
 
       const waypointsLeftOfType = waypoints.get(movingTo) || 0;
       if (waypointsLeftOfType > 0) {
         // the offset = the distance traveled, eg: 6 for r to r, 1 for r to o 
         distanceTraveled += offset;
-        console.log(`found waypoint, added distance: `, offset);
-        console.log(`- total distance: `, distanceTraveled);
+        // console.log(`found waypoint, added distance: `, offset);
+        // console.log(`- total distance: `, distanceTraveled);
         rearrangedPattern += movingTo.repeat(waypointsLeftOfType);
 
         waypoints.set(movingTo, waypointsLeftOfType - 1);
@@ -77,8 +77,8 @@ function maxDistanceTraveled(puzzleInput: string): number {
     }
   }
 
-  console.log(rearrangedPattern);
-  console.log(distanceTraveled);
+  // console.log(rearrangedPattern);
+  // console.log(distanceTraveled);
 
   return distanceTraveled;
 }

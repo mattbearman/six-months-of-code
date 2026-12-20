@@ -20,3 +20,11 @@ For this, I've got a few ideas, but I don't wanna hedge. I'm gonna say the map w
 Time to take a look...
 
 I wasn't even close.
+
+So the squares don't have to be grid aligned. My first thought was trigonometry, but then that's my first answer to most problems - break out the ol' SOH|CAH|TOA.
+
+But then I realised I don't need to know angles, just the difference between two trees in both the x and y dimension, and translate that for the other 2 trees.
+
+Get the x y of each tree, and iterate through, finding the x and y distance to every other tree after that one, then use that to see if there are other trees in the right place.
+
+Mostly worked, just had to ensure I didn't double count, by making sure I only checked in a clockwise direction. I'd already half got there by only looking at trees that come after the current on in the list, I also needed to make sure the X distance is greater than 0 (not moving backwards)
