@@ -1,7 +1,7 @@
 # Day 3
 
 _Due date: 2026-12-21_
-_Completed: _
+_Completed: 2026-12-20_
 
 I had a good idea for this one as soon as I saw it:
 
